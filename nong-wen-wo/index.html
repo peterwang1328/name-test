@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>農問我｜種田有問題，施肥、天氣都問我</title>
+<meta name="description" content="農問我，台語諧音「攏問我」。種田遇到問題，施肥、天氣、作物都可以問的服務構想。這是名稱測試頁，服務還沒有推出。">
+<meta property="og:title" content="農問我">
+<meta property="og:description" content="田裡的事，都問我。這是名稱測試頁，服務還沒有推出。">
+<meta property="og:locale" content="zh_TW">
+<meta name="theme-color" content="#17200F">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff;color:#17200F;font:400 1.1875rem/1.7 "PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
+.notice{margin:0;padding:.75rem 1.25rem;background:#17200F;color:#fff;text-align:center;font-weight:600;font-size:1.0625rem;line-height:1.5}
+.hero{position:relative;overflow:hidden;background:#CDE9F4;padding:2.5rem 1rem 7rem;display:flex;justify-content:center}
+.field{position:absolute;left:0;right:0;bottom:0;width:100%;height:58%}
+.sign{position:relative;width:min(100%,46rem)}
+.sign::before,.sign::after{content:"";position:absolute;top:60%;bottom:-3.75rem;width:1.125rem;background:#3B2715}
+.sign::before{left:16%}.sign::after{right:16%}
+.board{position:relative;z-index:1;background:#FFD21F;border:.3125rem solid #17200F;padding:1.5rem .75rem 1.375rem;text-align:center}
+h1{margin:0;font-weight:700;font-size:min(18.5vw,9rem);line-height:1.15;letter-spacing:.02em}
+.sub{margin:.625rem 0 0;font-size:clamp(1.25rem,5.2vw,2rem);font-weight:600;line-height:1.4}
+main{max-width:64rem;margin:0 auto;padding:2.75rem 1.25rem 3.5rem;display:grid;gap:2.75rem}
+h2{margin:0 0 .75rem;font-size:1.625rem;line-height:1.4;font-weight:700}
+p{margin:0}
+.asks{margin:0 0 1.75rem;padding:0;list-style:none;font-size:1.3125rem;font-weight:500;line-height:1.55}
+.asks li{padding:.5rem 0;text-indent:-.5em}
+#mean,#mean+p{text-indent:-.5em}
+button{display:block;width:100%;min-height:4rem;padding:.75rem 1.5rem;border:0;border-radius:.5rem;background:#14602F;color:#fff;font-family:inherit;font-weight:700;font-size:1.375rem;line-height:1.4;cursor:pointer;touch-action:manipulation}
+button:hover{background:#0F4C25}button:active{background:#0B3A1C}
+button:focus-visible{outline:.25rem solid #17200F;outline-offset:.25rem}
+.reply:not(:empty){margin-top:1.25rem;padding:1rem 1.25rem;background:#FFF1B0;font-weight:500}
+@media (min-width:56rem){
+.hero{padding:3.5rem 2rem 9rem}
+main{grid-template-columns:1.25fr 1fr;gap:5rem;padding-top:4rem}
+button{width:auto;min-width:18rem}}
+</style>
+</head>
+<body>
+<p class="notice">這是名稱測試頁，服務還沒有推出</p>
+<header class="hero">
+<svg class="field" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+<path fill="#8DB9B4" d="M0 150V92l130-44 96 38 150-72 118 66 92-34 134 58 120-74 142 62 98-30 120 42v46z"/>
+<rect y="150" width="1200" height="370" fill="#6A4526"/>
+<g fill="#4F9A3D"><polygon points="434,150 446,150 -1300,520 -1500,520"/><polygon points="460,150 472,150 -977,520 -1177,520"/><polygon points="486,150 498,150 -654,520 -854,520"/><polygon points="512,150 524,150 -330,520 -531,520"/><polygon points="538,150 550,150 -7,520 -208,520"/><polygon points="564,150 576,150 316,520 115,520"/><polygon points="590,150 602,150 639,520 438,520"/><polygon points="616,150 628,150 962,520 762,520"/><polygon points="642,150 654,150 1285,520 1085,520"/><polygon points="668,150 680,150 1608,520 1408,520"/><polygon points="694,150 706,150 1931,520 1731,520"/><polygon points="720,150 732,150 2254,520 2054,520"/><polygon points="746,150 758,150 2577,520 2377,520"/></g></svg>
+<div class="sign"><div class="board">
+<h1>農問我</h1>
+<p class="sub">田裡的事，都問我</p>
+</div></div>
+</header>
+<main>
+<section aria-labelledby="ask">
+<h2 id="ask">例如，您可以這樣問</h2>
+<ul class="asks">
+<li>「水稻什麼時候要追肥？」</li>
+<li>「明天適合施肥嗎？」</li>
+<li>「葉子有斑點，是什麼問題？」</li>
+</ul>
+<button type="button" id="want">我想用這個服務</button>
+<p class="reply" id="reply" role="status"></p>
+</section>
+<section aria-labelledby="mean">
+<h2 id="mean">「農問我」是什麼意思？</h2>
+<p>「農問我」念起來像台語的「攏問我」，意思是「都問我」。種田遇到問題，都可以問我。</p>
+</section>
+</main>
+<script>
+document.getElementById('want').addEventListener('click',function(){
+document.getElementById('reply').textContent='謝謝您！服務還沒有推出，現在還不能使用。您不需要留下任何資料。';
+});
+</script>
+</body>
+</html>
